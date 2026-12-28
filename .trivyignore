@@ -1,2 +1,3 @@
 # Résiduelle dans l'image de base python:3.11-slim (wheel non utilisé au runtime)
 CVE-2026-24049
+CVE-2026-23949
