@@ -33,7 +33,7 @@ jobs:
       - name: Construire l'image Docker
         run: docker build --build-arg APP_VERSION=${{ github.ref_name }} -t qualicacao:ci .
       - name: Scanner l'image avec Trivy
-        uses: aquasecurity/trivy-action@<57a97c7e7821a5776cebc9bb87c984fa69cba8f1>
+        uses: aquasecurity/trivy-action@57a97c7e7821a5776cebc9bb87c984fa69cba8f1
         with:
           image-ref: qualicacao:ci
           severity: CRITICAL,HIGH
